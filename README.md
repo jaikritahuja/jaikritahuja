@@ -4,7 +4,7 @@
   <img alt="Simulated Variance Gamma price paths" src="assets/banner-light.svg" width="100%">
 </picture>
 
-**Mathematics undergraduate**
+**Mathematics undergraduate student** · [LinkedIn](https://linkedin.com/in/jaikritahuja)
 
 Awarded three research fellowships:
 
@@ -23,5 +23,3 @@ cut mean pricing error by 17.1%, but not on high-volatility dates.
 **Professor Nagpaul Research Fellowship, 2026-27 (current)**<br>
 Credit risk. How default probabilities and recovery rates determine credit default
 swap spreads.
-
-[LinkedIn](https://linkedin.com/in/jaikritahuja)
